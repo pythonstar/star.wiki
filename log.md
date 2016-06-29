@@ -10,5 +10,5 @@
 无
 
 ### 示例
-* star.log('hello')
-* star.log('hello', 'log.txt')
+    star.log('hello')
+    star.log('hello', 'log.txt')
