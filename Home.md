@@ -4,6 +4,12 @@
 ### 使用方法
 * 1、在Python安装目录的lib文件夹下（如D:\Python27\Lib），直接gitclone地址：https://github.com/pythonstar/star.git
 * 2、在你的任何Python工程中import star后，即可使用所有功能。
+```
+import star
+from star.APK import APK
+from star.ZIP import ZIP
+from star.AXML import AXML
+```
 
 ### 说明文档
 * 见[《说明文档》](https://github.com/pythonstar/star/wiki/%E8%AF%B4%E6%98%8E%E6%96%87%E6%A1%A3)
