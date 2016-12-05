@@ -14,12 +14,12 @@ print star.md5(1)
 ```
 内部实现：
 ```
-def md5(buf):
-    if isinstance(word, unicode):
-        word = word.encode("utf-8")
-    elif not isinstance(word, str):
-        word = str(word)
+def md5hex(buf):
+    if isinstance(buf, unicode):
+        buf = buf.encode("utf-8")
+    elif not isinstance(buf, str):
+        buf = str(buf)
     m = hashlib.md5()
-    m.update(word)
+    m.update(buf)
     return m.hexdigest()
 ```
