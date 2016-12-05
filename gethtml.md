@@ -1,5 +1,6 @@
 ### 功能
 以requests.get方式获取url源码。参考函数：[fetchurl](https://github.com/pythonstar/star/wiki/fetchurl)。
+参考函数：[fetchurl](https://github.com/pythonstar/star/wiki/fetchurl)、[gethtmlex](https://github.com/pythonstar/star/wiki/gethtmlex)
 
 ### 参数
 - url：字符串，网址。
