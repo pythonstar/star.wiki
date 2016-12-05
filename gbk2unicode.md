@@ -11,3 +11,7 @@ unicode字符串。
 ```
 print star.gbk2unicode(sys.argv[1])
 ```
+等同于
+```
+s.decode('gbk', 'ignore')
+```
