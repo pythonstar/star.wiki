@@ -10,11 +10,16 @@
 ### 示例
 ```
 print star.md5('hello')
+print star.md5(1)
 ```
 内部实现：
 ```
 def md5(buf):
-    m2 = hashlib.md5()
-    m2.update(buf)
-    return m2.hexdigest()
+    if isinstance(word, unicode):
+        word = word.encode("utf-8")
+    elif not isinstance(word, str):
+        word = str(word)
+    m = hashlib.md5()
+    m.update(word)
+    return m.hexdigest()
 ```
